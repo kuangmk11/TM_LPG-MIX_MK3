@@ -37,19 +37,45 @@ The PCB design is intended to be processed using the
 ## Libraries
 
 The project is self-contained: clone it, open it, and everything resolves with no global KiCad
-configuration. Every non-stock footprint the boards use lives in `TM_LPG-MIX_MK3.pretty` under the
-`modular` nickname, the custom symbols are in `CGE_symbols.lib`, and the 3D models are in `3d/` -
-all three registered in the project-local `fp-lib-table` / `sym-lib-table`.
+configuration. The non-stock footprints come from the
+[Missing Mile Modular house library](https://github.com/kuangmk11/MissingMile-KiCad-Library),
+vendored into `MMM.pretty` under the `MMM` nickname, with its 3D models in `3d/` and its symbols
+in `CGE_symbols.lib` - all registered in the project-local `fp-lib-table` / `sym-lib-table`.
+`MMM-library-version.txt` records which revision of the library is installed.
 
 | Footprint | Part |
 | --- | --- |
-| `CGE_Vactrol` | home-made axial vactrol |
-| `SW_100_SPDT` | Taiway 100-SP1T1B1M1QE variation switch |
-| `SW_200_MDP3_DPDT` | Taiway 200-MDP3 LPG/Mix mode switch |
-| `LED_3mm`, `Thonkiconn_PJ301M`, `Potentiometer_Alpha_RD901F-40-00D_Single_Vertical` | panel hardware |
+| `MMM:CGE_Vactrol` | home-made axial vactrol |
+| `MMM:SW_100_SPDT` | Taiway 100-SP1T1B1M1QE variation switch |
+| `MMM:SW_Taiway_200_DPDT` | Taiway 200-MDP3 LPG/Mix mode switch |
+| `MMM:LED_3mm`, `MMM:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical` | panel hardware |
+
+To pick up a newer library, re-run `install.sh <this directory>` from the library repo and
+re-run DRC.
 
 `Custom_vactrol.kicad_mod` in the project root is the KiCad 5 predecessor of `CGE_Vactrol`, kept
 with the rest of the legacy files. It is not used by the current boards.
+
+## Known issue: SW5 mode switch throws are reversed
+
+**Do not fab without reading this.** SW5's placed footprint numbers its pads 3-2-1 / 6-5-4 along
+each row. The Taiway datasheet numbers them 1-2-3 / 4-5-6, so pads 1 and 3 are swapped relative to
+the real part. The board is paired with the unmodified stock `Switch:SW_DPDT_x2` symbol, whose
+common pin is 2, so the pole lands on the correct centre pin and nothing shorts or misroutes - but
+each switch position selects the *other* throw. In practice the LPG/Mix switch works and selects
+the opposite mode from whatever the panel says.
+
+The land pattern is identical either way - same holes, same drills - so this is not a fit problem
+and no already-fabbed board needs replacing. `MMM:SW_Taiway_200_DPDT` carries the correct
+numbering, so KiCad will report a footprint-vs-library mismatch on SW5 until it is resolved. Three
+ways out, cheapest first:
+
+1. **Swap the panel legend.** Costs nothing, and correct if you don't mind the schematic's pin 1
+   being the physical pin 3.
+2. **Swap the two nets on the switch in the schematic**, then re-import the footprint. Keeps the
+   existing copper.
+3. **Re-import the footprint and reroute** the four affected traces so each net reaches the
+   physical pin the schematic intends.
 
 ## Licence
 

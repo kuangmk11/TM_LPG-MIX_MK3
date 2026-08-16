@@ -38,7 +38,7 @@
 		(at -2.54 0) (size 1.7 1.7) (drill 1.1)
 		(layers "*.Cu" "*.Mask") (uuid 7c2e1d70-4a2b-4f3c-8d1e-1b3f5c9e0e23)
 	)
-	(model "${KIPRJMOD}/3d/141_200MSPxT1B1M2xE.stp"
+	(model "${KIPRJMOD}/3d/200MSPxT2B1M2xE.stp"
 		(offset (xyz 0 0 0))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))
