@@ -1,6 +1,6 @@
 (export (version D)
   (design
-    (source /ix2/Chris/Synth/Worng/TM_LPG-MIX/TM_LPG-MIX.sch)
+    (source /ix2/Chris/Synth/Worng/TM_LPG-MIX_MK3/TM_LPG-MIX_MK3.sch)
     (date "Sun 24 Sep 2023 13:35:32 BST")
     (tool "Eeschema 5.1.12-84ad8e8a86~92~ubuntu18.04.1")
     (sheet (number 1) (name /) (tstamps /)
@@ -9,7 +9,7 @@
         (company)
         (rev)
         (date)
-        (source TM_LPG-MIX.sch)
+        (source TM_LPG-MIX_MK3.sch)
         (comment (number 1) (value "Turing Machine Pulses and Gates headers."))
         (comment (number 2) (value "The sub-sheet is a circuit for a daughter board which allows switching between the"))
         (comment (number 3) (value "This version can be constructed as a mixer, a low-pass gate or switchable between them."))

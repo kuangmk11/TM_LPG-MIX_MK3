@@ -15,7 +15,7 @@ LibDir=
 [pcbnew]
 version=1
 PageLayoutDescrFile=
-LastNetListRead=TM_LPG-MIX.net
+LastNetListRead=TM_LPG-MIX_MK3.net
 CopperLayerCount=2
 BoardThickness=1.6
 AllowMicroVias=0

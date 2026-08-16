@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "CGE_symbols") (type "Legacy") (uri "${KIPRJMOD}/CGE_symbols.lib") (options "") (descr "Custom symbols (audio jack etc.) shipped with this project"))
+	(lib (name "TM_LPG-MIX_MK3-cache") (type "Legacy") (uri "${KIPRJMOD}/TM_LPG-MIX_MK3-cache.lib") (options "") (descr "Legacy project cache library"))
+)
