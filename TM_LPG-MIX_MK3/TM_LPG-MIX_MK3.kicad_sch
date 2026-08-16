@@ -20618,6 +20618,7 @@
 	(symbol
 		(lib_id "Switch:SW_DPDT_x2")
 		(at 177.8 67.31 270)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22338,6 +22339,7 @@
 	(symbol
 		(lib_id "Switch:SW_DPDT_x2")
 		(at 177.8 36.83 270)
+		(mirror y)
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)

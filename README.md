@@ -56,26 +56,25 @@ re-run DRC.
 `Custom_vactrol.kicad_mod` in the project root is the KiCad 5 predecessor of `CGE_Vactrol`, kept
 with the rest of the legacy files. It is not used by the current boards.
 
-## Known issue: SW5 mode switch throws are reversed
+## Fixed: SW5 mode switch throws
 
-**Do not fab without reading this.** SW5's placed footprint numbers its pads 3-2-1 / 6-5-4 along
-each row. The Taiway datasheet numbers them 1-2-3 / 4-5-6, so pads 1 and 3 are swapped relative to
-the real part. The board is paired with the unmodified stock `Switch:SW_DPDT_x2` symbol, whose
-common pin is 2, so the pole lands on the correct centre pin and nothing shorts or misroutes - but
-each switch position selects the *other* throw. In practice the LPG/Mix switch works and selects
-the opposite mode from whatever the panel says.
+SW5's footprint used to number its pads 3-2-1 / 6-5-4 along each row, mirrored against the Taiway
+datasheet's 1-2-3 / 4-5-6. Paired with the stock `Switch:SW_DPDT_x2` symbol the pole still landed
+on the correct centre pin, so nothing shorted and DRC was clean - but each switch position selected
+the *other* throw, so the LPG/Mix switch chose the opposite mode from the panel legend.
 
-The land pattern is identical either way - same holes, same drills - so this is not a fit problem
-and no already-fabbed board needs replacing. `MMM:SW_Taiway_200_DPDT` carries the correct
-numbering, so KiCad will report a footprint-vs-library mismatch on SW5 until it is resolved. Three
-ways out, cheapest first:
+Fixed by swapping the two throws on SW5 in the schematic (both units are now mirrored, which swaps
+pins 1/3 and 4/6 in place and leaves the commons 2/5 where they were) and renumbering the placed
+pads to the library's datasheet numbering. Because the nets stayed with their holes, **no copper
+moved and nothing needed rerouting**. The schematic now reads: pin 1 / 4 to C6 / C5 (LPG
+capacitors), pin 3 / 6 to R20 / R21 (Mix resistors), commons on 2 / 5 to /SUMR and /SUML.
 
-1. **Swap the panel legend.** Costs nothing, and correct if you don't mind the schematic's pin 1
-   being the physical pin 3.
-2. **Swap the two nets on the switch in the schematic**, then re-import the footprint. Keeps the
-   existing copper.
-3. **Re-import the footprint and reroute** the four affected traces so each net reaches the
-   physical pin the schematic intends.
+Two follow-ups when you next open the project in KiCad:
+
+- The two unnamed nets on the switch still carry their old auto-generated names, `Net-(SW5A-A)` on
+  the capacitor side and `Net-(SW5A-C)` on the resistor side. The first "Update PCB from Schematic"
+  will rename them. Cosmetic only - connectivity is already correct and verified.
+- Re-run DRC before fabbing, as always.
 
 ## Licence
 
