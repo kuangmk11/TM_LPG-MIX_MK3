@@ -36,15 +36,20 @@ The PCB design is intended to be processed using the
 
 ## Libraries
 
-The custom vactrol footprint (`Custom_vactrol.kicad_mod`), the custom symbol library
-(`CGE_symbols.lib`) and the 3D models in `3d/` all ship with the project. `CGE_symbols` and the
-project's `TM_LPG-MIX_MK3.pretty` footprint library are registered in the project-local
-`sym-lib-table` / `fp-lib-table`, so they resolve without any global KiCad configuration.
+The project is self-contained: clone it, open it, and everything resolves with no global KiCad
+configuration. Every non-stock footprint the boards use lives in `TM_LPG-MIX_MK3.pretty` under the
+`modular` nickname, the custom symbols are in `CGE_symbols.lib`, and the 3D models are in `3d/` -
+all three registered in the project-local `fp-lib-table` / `sym-lib-table`.
 
-Two footprint libraries are **not** included and must exist in your global footprint table:
+| Footprint | Part |
+| --- | --- |
+| `CGE_Vactrol` | home-made axial vactrol |
+| `SW_100_SPDT` | Taiway 100-SP1T1B1M1QE variation switch |
+| `SW_200_MDP3_DPDT` | Taiway 200-MDP3 LPG/Mix mode switch |
+| `LED_3mm`, `Thonkiconn_PJ301M`, `Potentiometer_Alpha_RD901F-40-00D_Single_Vertical` | panel hardware |
 
-- `Footprints` - provides `CGE_Vactrol` (8 placements)
-- `Modular` - provides `SW_100_SPDT` (4 placements) and `SW_200_MDP3_DPDT` (1 placement)
+`Custom_vactrol.kicad_mod` in the project root is the KiCad 5 predecessor of `CGE_Vactrol`, kept
+with the rest of the legacy files. It is not used by the current boards.
 
 ## Licence
 

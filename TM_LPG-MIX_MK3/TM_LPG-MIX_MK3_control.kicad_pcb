@@ -812,7 +812,7 @@
 			)
 		)
 	)
-	(footprint "Modular:SW_100_SPDT"
+	(footprint "modular:SW_100_SPDT"
 		(layer "F.Cu")
 		(uuid "0caaeaa4-5e4d-455d-85f8-4473d872bb37")
 		(at 121.77 97.77 90)
@@ -1313,7 +1313,7 @@
 			)
 		)
 	)
-	(footprint "Footprints:CGE_Vactrol"
+	(footprint "modular:CGE_Vactrol"
 		(layer "F.Cu")
 		(uuid "1560c238-9222-4dea-a42a-9f71b1c48718")
 		(at 159.692904 76.026935 180)
@@ -1755,7 +1755,7 @@
 			)
 		)
 	)
-	(footprint "Modular:SW_100_SPDT"
+	(footprint "modular:SW_100_SPDT"
 		(layer "F.Cu")
 		(uuid "1a226425-2a44-4532-b1d7-ff9d68f839a9")
 		(at 128.82 97.77 90)
@@ -3272,7 +3272,7 @@
 			)
 		)
 	)
-	(footprint "Modular:SW_200_MDP3_DPDT"
+	(footprint "modular:SW_200_MDP3_DPDT"
 		(layer "F.Cu")
 		(uuid "5fa8ab22-4b44-4d34-84c7-6e4c8fb5f2b4")
 		(at 120.88 112.17 90)
@@ -3449,7 +3449,7 @@
 			)
 		)
 	)
-	(footprint "Footprints:CGE_Vactrol"
+	(footprint "modular:CGE_Vactrol"
 		(layer "F.Cu")
 		(uuid "60e6414a-c24b-49cb-8504-549069286c7a")
 		(at 159.713 61.229 180)
@@ -5103,7 +5103,7 @@
 			)
 		)
 	)
-	(footprint "Footprints:CGE_Vactrol"
+	(footprint "modular:CGE_Vactrol"
 		(layer "F.Cu")
 		(uuid "810b638c-23ae-42a0-91e6-a8094777a64c")
 		(at 159.713 46.529 180)
@@ -5545,7 +5545,7 @@
 			)
 		)
 	)
-	(footprint "Modular:SW_100_SPDT"
+	(footprint "modular:SW_100_SPDT"
 		(layer "F.Cu")
 		(uuid "8d7f6fd6-3c84-45fc-ae92-4e2524bf375d")
 		(at 132.42 127.29 90)
@@ -6347,7 +6347,7 @@
 			)
 		)
 	)
-	(footprint "Modular:SW_100_SPDT"
+	(footprint "modular:SW_100_SPDT"
 		(layer "F.Cu")
 		(uuid "be2e3653-366b-445e-9905-fab59935c51b")
 		(at 135.87 97.77 90)
@@ -7390,7 +7390,7 @@
 			)
 		)
 	)
-	(footprint "Footprints:CGE_Vactrol"
+	(footprint "modular:CGE_Vactrol"
 		(layer "F.Cu")
 		(uuid "da17f609-40a2-4278-98d0-631b449da408")
 		(at 159.72 90.929 180)
@@ -9174,7 +9174,7 @@
 			)
 		)
 	)
-	(footprint "Footprints:CGE_Vactrol"
+	(footprint "modular:CGE_Vactrol"
 		(layer "B.Cu")
 		(uuid "13b1b914-1f38-4df2-b894-151b1f224cf5")
 		(at 159.613 63.531 180)
@@ -10612,7 +10612,7 @@
 			)
 		)
 	)
-	(footprint "Footprints:CGE_Vactrol"
+	(footprint "modular:CGE_Vactrol"
 		(layer "B.Cu")
 		(uuid "4edc5056-5b04-467c-bc8c-582f5b75b5e7")
 		(at 159.713 78.531 180)
@@ -11060,7 +11060,7 @@
 			)
 		)
 	)
-	(footprint "Footprints:CGE_Vactrol"
+	(footprint "modular:CGE_Vactrol"
 		(layer "B.Cu")
 		(uuid "58fe94db-6c88-4753-a932-6ffc69e79a39")
 		(at 159.82 32.365 180)
@@ -13443,7 +13443,7 @@
 			)
 		)
 	)
-	(footprint "Footprints:CGE_Vactrol"
+	(footprint "modular:CGE_Vactrol"
 		(layer "B.Cu")
 		(uuid "89a5601b-5420-488a-919a-b57c97aa49c1")
 		(at 159.72 49.43 180)

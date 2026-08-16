@@ -9394,7 +9394,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Footprints:CGE_Vactrol"
+		(property "Footprint" "modular:CGE_Vactrol"
 			(at 85.09 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -9712,7 +9712,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Footprints:CGE_Vactrol"
+		(property "Footprint" "modular:CGE_Vactrol"
 			(at 133.35 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -10144,7 +10144,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Footprints:CGE_Vactrol"
+		(property "Footprint" "modular:CGE_Vactrol"
 			(at 85.09 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -10462,7 +10462,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Footprints:CGE_Vactrol"
+		(property "Footprint" "modular:CGE_Vactrol"
 			(at 133.35 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -10894,7 +10894,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Footprints:CGE_Vactrol"
+		(property "Footprint" "modular:CGE_Vactrol"
 			(at 85.09 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -11212,7 +11212,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Footprints:CGE_Vactrol"
+		(property "Footprint" "modular:CGE_Vactrol"
 			(at 133.35 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -11644,7 +11644,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Footprints:CGE_Vactrol"
+		(property "Footprint" "modular:CGE_Vactrol"
 			(at 85.09 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -11962,7 +11962,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Footprints:CGE_Vactrol"
+		(property "Footprint" "modular:CGE_Vactrol"
 			(at 133.35 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -16483,7 +16483,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Modular:SW_100_SPDT"
+		(property "Footprint" "modular:SW_100_SPDT"
 			(at 180.34 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -16561,7 +16561,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Modular:SW_100_SPDT"
+		(property "Footprint" "modular:SW_100_SPDT"
 			(at 180.34 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -16639,7 +16639,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Modular:SW_100_SPDT"
+		(property "Footprint" "modular:SW_100_SPDT"
 			(at 180.34 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -20649,7 +20649,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Modular:SW_200_MDP3_DPDT"
+		(property "Footprint" "modular:SW_200_MDP3_DPDT"
 			(at 177.8 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -20975,7 +20975,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Modular:SW_100_SPDT"
+		(property "Footprint" "modular:SW_100_SPDT"
 			(at 77.47 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -22369,7 +22369,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Modular:SW_200_MDP3_DPDT"
+		(property "Footprint" "modular:SW_200_MDP3_DPDT"
 			(at 177.8 36.83 0)
 			(hide yes)
 			(show_name no)
