@@ -60,68 +60,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "unconnected_items|100525000|109550000|F.Cu|4|da99c677-ba87-4b71-970b-5a8629481d6c|fb3e68ab-0e46-4457-aa95-88a3f9333ffc",
-          ""
-        ],
-        [
-          "unconnected_items|102300000|108950000|F.Cu|4|46122bfe-7124-4543-939e-7376b32fd706|513f1ff1-a73b-45db-aeac-4eb221bf0bf6",
-          ""
-        ],
-        [
-          "unconnected_items|103700000|119750000|F.Cu|4|4792a9a8-7c55-4142-90fb-9eb730519111|000820a0-f105-4634-aefb-68fc32ab20e9",
-          ""
-        ],
-        [
-          "unconnected_items|103700000|49400000|F.Cu|4|556bbb86-f23f-4b58-823c-9b5627dde87b|4bb705ec-ae46-44ca-93de-be5a196517c8",
-          ""
-        ],
-        [
-          "unconnected_items|105650000|74286667|F.Cu|4|022f6a15-4e97-49e9-b996-f81233951913|f7ef06d0-c686-4e35-b05b-a99100b43fd8",
-          ""
-        ],
-        [
-          "unconnected_items|107550000|92700000|F.Cu|4|7653f595-9a3c-4be2-bfa1-ffb37df706b7|750db75f-fda9-4a6f-95a3-1f1e0e227739",
-          ""
-        ],
-        [
-          "unconnected_items|108225000|36875000|F.Cu|4|e04f954f-04a4-4774-9a3f-b9d8405d54e5|3a6f9bd5-9ef8-4ce4-a19d-2d35e51e969d",
-          ""
-        ],
-        [
-          "unconnected_items|115320000|80720000|F.Cu|4|44895770-3d7e-492f-9f06-d7b79987936c|64f72a95-1c58-41c7-aab8-320e505d4591",
-          ""
-        ],
-        [
-          "unconnected_items|115320000|98250000|F.Cu|4|396d0e6a-ba17-4105-affe-01162a6fad75|6b18ae81-6ef9-422d-824f-fe9ee8fda460",
-          ""
-        ],
-        [
-          "unconnected_items|118550000|78700000|F.Cu|4|e2a0f799-0a80-48b8-972e-10f90d844781|13f1741a-b68e-4adb-80bd-5b5793a0c1b1",
-          ""
-        ],
-        [
-          "unconnected_items|125045000|53255000|F.Cu|4|7f987ac0-c9cb-44eb-878f-c7c77d4066ee|5fcbe75a-1f46-41f1-bda4-272d2f6d04bb",
-          ""
-        ],
-        [
-          "unconnected_items|125495000|35905000|F.Cu|4|ec69b290-1b13-4e3c-9c83-5fc2979e0b66|ad2182c1-fd4d-40fa-be61-5b00443eb605",
-          ""
-        ],
-        [
-          "unconnected_items|126620000|35380000|F.Cu|4|ad1049d4-8ef0-43d6-873c-4f2acdf511d4|eeaac065-eb82-4f88-8b42-8ceb54841fb1",
-          ""
-        ],
-        [
-          "unconnected_items|135170000|34343604|F.Cu|4|477f3a90-927b-46ea-a412-2100067e3444|b7686545-445f-4f10-883b-e75c4f84ad7b",
-          ""
-        ],
-        [
-          "unconnected_items|87150000|129450000|F.Cu|4|383c6329-7653-4292-b4e4-dd1f64931ec6|e8f10b5d-8eb0-4a26-b2a6-44e0cc24a3c4",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "filename": "board_design_settings.json",
         "version": 2
@@ -307,7 +246,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "MK3"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -1074,7 +1013,7 @@
         "uuid": "0b28234d-43e3-4831-bdf6-caa5e8e57312"
       }
     ],
-    "used_designators": "J1-4",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
