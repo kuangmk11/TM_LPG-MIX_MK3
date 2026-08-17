@@ -1,6 +1,6 @@
 # Front panel style
 
-**Version 1.08.**
+**Version 1.09.**
 
 House style for my module front panels — what marks go on them, what each one means, and
 where it sits. It is a drawing spec, not a program: a panel is in the style if it satisfies
@@ -342,6 +342,36 @@ two identical controls, which is the only reading that does not double them.
 identically, so `A`/`B` could have been said once. It is said on every switch, because it
 is a position mark and not a name: the panel has to answer "which way is bus A" at the
 switch the hand is on, not at the top of the column.
+
+**LPG-MIX MK3, and adding controls to a panel that is already drawn.**
+
+*The panel's own metric wins over this document.* MK3's panel was drawn before v1.08 retired
+the fixed pitch: every label on it is 1.6 mm on a 1.70 mm pitch, one character per cell. The two
+controls MK3 adds are set the same way. A label in the current proportional metric would be
+correct by this spec and visibly wrong beside `MODE`. Where a panel already exists, match it, and
+note the exception here rather than half-converting the artwork.
+
+*`SW7` gets no name.* It carries three position marks — `33N` above, the unmarked centre, `110N`
+below, on `SW5`'s own two mark baselines — and no name of its own. There is nowhere to put one:
+`RANGE` at `SMALL_SIZE` needs about 9 mm and the only gap is the 5.2 mm between `SW5`'s `LPG` mark
+and `SW7`'s hole. The three capacitance values are self-describing, and the switch is paired
+vertically with its marks while the neighbouring `MODE` reads horizontally, so the two switches
+do not get confused.
+
+*`DECAY` and `SW7` get no outline.* They are one function and the outline rule would fit, but any
+box wide enough to hold both also swallows the variation row's `3` mark, which belongs to a
+different group. A grouping mark that has to enclose a foreign label is worse than no grouping
+mark.
+
+*Clearance on an inherited panel is checked relatively, not absolutely.* Nominal hardware radii
+say the built panel collides with itself everywhere — knobs overlap, travel dots sit under the
+knob, labels tuck under nuts — because the artwork is drawn tighter than nominal and works. So
+the check measures what the existing panel already demonstrates for each hole diameter, and
+requires new controls to be no tighter than that. Absolute thresholds only produce noise.
+
+*Render it.* MK3's `SW7` passed every numeric clearance check at its first position and was still
+wrong: the hole sat on top of an existing label the arithmetic had not been told about. Rule 4
+below is not optional.
 
 ## Checking a panel
 

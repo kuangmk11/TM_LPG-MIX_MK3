@@ -8,10 +8,10 @@
 		(title "Turing Machine LPG / Mix Expander MK3")
 		(rev "MK3")
 		(company "Missing Mile Modular")
-		(comment 1 "Turing Machine Pulses and Gates headers.")
-		(comment 2 "The sub-sheet is a circuit for a daughter board which allows switching between the")
-		(comment 3 "This version can be constructed as a mixer, a low-pass gate or switchable between them.")
-		(comment 4 "Based on the Worng TM-LPG-X (https://github.com/morganmcw/TM-LPG-X)")
+		(comment 1 "Based on the Worng TM-LPG-X (https://github.com/morganmcw/TM-LPG-X)")
+		(comment 2 "Mixer, low-pass gate, or switchable between them on SW5.")
+		(comment 3 "MK3 adds DECAY (RV5), live in both modes, and LPG RANGE (SW7): 10n / 33n / 110n.")
+		(comment 4 "GATES/PULSES selected by SW6 or the MODE CV input. Flat sheet - no sub-sheets.")
 	)
 	(lib_symbols
 		(symbol "Amplifier_Operational:TL072"

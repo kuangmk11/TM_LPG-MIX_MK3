@@ -936,7 +936,7 @@
 			(uuid "210ece26-937d-47f9-b0f1-4813bf4f5917")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d/141_200MSPxT1B1M2xE.stp"
+		(model "${KIPRJMOD}/3d/200MSPxT2B1M2xE.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1879,7 +1879,7 @@
 			(uuid "ae9d4186-a30a-449e-a815-de00a6d7847e")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d/141_200MSPxT1B1M2xE.stp"
+		(model "${KIPRJMOD}/3d/200MSPxT2B1M2xE.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5669,7 +5669,7 @@
 			(uuid "b1b15015-ebe7-47eb-8894-dac4191b7e4c")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d/141_200MSPxT1B1M2xE.stp"
+		(model "${KIPRJMOD}/3d/200MSPxT2B1M2xE.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6471,7 +6471,7 @@
 			(uuid "525c43f0-debd-4c6c-9983-f7e456d48915")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d/141_200MSPxT1B1M2xE.stp"
+		(model "${KIPRJMOD}/3d/200MSPxT2B1M2xE.stp"
 			(offset
 				(xyz 0 0 0)
 			)
