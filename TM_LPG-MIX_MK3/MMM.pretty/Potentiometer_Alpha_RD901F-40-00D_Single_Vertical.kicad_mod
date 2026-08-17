@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "Potentiometer, vertical, 9mm, single. Local copy of the KiCad stock footprint, carrying the Alpha RD901F STEP with the offset/rotation needed to seat it (KiCad ships no model for this part). http://www.taiwanalpha.com.tw/downloads?target=products&id=113")
+	(descr "Taiwan Alpha RD901F-40-00D, 9 mm vertical single-gang potentiometer. Land pattern verified against doc/alpha pots.pdf: 3-o1.0 holes spanning 5.0 (2.5 pitch), mounting lugs 7.5 from the pin row and 9.6 apart centre to centre (datasheet 11.4 outer span less 1.8 lug width), lug slots 1.1 x 1.8 - all exact. Wiper is pin 2, the centre pin. Bushing M7x0.75. Local copy of the KiCad stock footprint, carrying the Alpha RD901F STEP with the offset and rotation needed to seat it, since KiCad ships no model for this part.")
 	(tags "potentiometer vertical 9mm single")
 	(property "Reference" "REF**"
 		(at 6.71 -4.64 180)
