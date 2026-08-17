@@ -1129,7 +1129,7 @@
 			)
 		)
 	)
-	(footprint "MMM:SW_100_SPDT"
+	(footprint "MMM:SW_Taiway_200_SPDT_CommonPin1"
 		(layer "F.Cu")
 		(uuid "0caaeaa4-5e4d-455d-85f8-4473d872bb37")
 		(at 121.77 97.77 90)
@@ -2072,7 +2072,7 @@
 			)
 		)
 	)
-	(footprint "MMM:SW_100_SPDT"
+	(footprint "MMM:SW_Taiway_200_SPDT_CommonPin1"
 		(layer "F.Cu")
 		(uuid "1a226425-2a44-4532-b1d7-ff9d68f839a9")
 		(at 128.82 97.77 90)
@@ -6179,7 +6179,7 @@
 			)
 		)
 	)
-	(footprint "MMM:SW_100_SPDT"
+	(footprint "MMM:SW_Taiway_200_SPDT_CommonPin1"
 		(layer "F.Cu")
 		(uuid "8d7f6fd6-3c84-45fc-ae92-4e2524bf375d")
 		(at 132.42 127.29 90)
@@ -6981,7 +6981,7 @@
 			)
 		)
 	)
-	(footprint "MMM:SW_100_SPDT"
+	(footprint "MMM:SW_Taiway_200_SPDT_CommonPin1"
 		(layer "F.Cu")
 		(uuid "be2e3653-366b-445e-9905-fab59935c51b")
 		(at 135.87 97.77 90)

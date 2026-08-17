@@ -1,14 +1,14 @@
-(footprint "SW_100_SPDT"
+(footprint "SW_Taiway_200_SPDT_CommonPin1"
 	(version 20240108)
 	(generator "hand")
 	(layer "F.Cu")
-	(descr "Taiway 100-series sub-miniature SPDT ON-OFF-ON toggle, PCB vertical. Single-pole = one row of the 200-series DPDT (SW_200_MDP3_DPDT). M2 PC thru-hole terminals on 2.54 pitch, 10-48 UNS bushing (o4.80 thread) -> o4.95 panel hole. PAD 1 IS THE CENTRE PIN = the switch common (deliberate remap matching SW_200_MDP3_DPDT so the schematic common net lands on the centre terminal); pads 2 and 3 are the two throws. Wire all 3 for SPDT, or common + one throw for SPST. NOTE: body depth (Y, perpendicular to throw axis) is APPROXIMATE -- copied/narrowed from the 200-series until confirmed against a Taiway 100-series datasheet. Throw-axis width (X) and the pad grid are exact (shared molding).")
-	(tags "toggle switch spdt spst on-off-on subminiature taiway 100 eurorack")
+	(descr "Taiway series 200 sub-miniature SPDT. Same land pattern as SW_Taiway_200_SPDT - three terminals in a line on 2.54, 10-48 UNS bushing (o4.80 thread) -> o4.95 panel hole - but numbered with PAD 1 ON THE CENTRE (common) terminal instead of pad 2. DEPRECATED: use SW_Taiway_200_SPDT for new designs. Kept because TM_LPG-MIX MK3 has four variation switches already routed to this numbering with a two-pin Switch:SW_SPST symbol, and the common sits on the centre terminal either way - which is all the switch itself cares about. Formerly called SW_100_SPDT, which was simply wrong: the Taiway 100 series is the Miniature range, .185 [4.70] terminal pitch and a 1/4-40UNS bushing, and would not fit this footprint or its panel hole.")
+	(tags "toggle switch spdt spst on-on on-off-on subminiature taiway 200 eurorack deprecated")
 	(attr through_hole)
 	(property "Reference" "SW" (at 0 -4.0 0) (layer "F.SilkS")
 		(uuid 7c2e1d70-4a2b-4f3c-8d1e-1b3f5c9e0e11) (effects (font (size 1 1) (thickness 0.15)))
 	)
-	(property "Value" "SW_100_SPDT" (at 0 4.0 0) (layer "F.Fab")
+	(property "Value" "SW_Taiway_200_SPDT_CommonPin1" (at 0 4.0 0) (layer "F.Fab")
 		(uuid 7c2e1d70-4a2b-4f3c-8d1e-1b3f5c9e0e12) (effects (font (size 1 1) (thickness 0.15)))
 	)
 	(fp_rect
