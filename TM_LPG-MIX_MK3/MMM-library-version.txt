@@ -1,4 +1,4 @@
 Missing Mile Modular house library
-revision: 6b6e232
+revision: 4183445
 nickname: MMM
-footprints: CGE_Vactrol, Hole_3.2mm, Hole_4.95mm, Hole_6mm, Hole_7mm, LED_3mm, Potentiometer_Alpha_RD901F-40-00D_Single_Vertical, SW_100_SPDT, SW_T2_4X_DPDT, SW_Taiway_200_DPDT, SW_Taiway_200_SPDT, Thonkiconn_PJ301M
+footprints: CGE_Vactrol, Hole_3.2mm, Hole_4.95mm, Hole_6mm, Hole_7mm, LED_3mm, Potentiometer_Alpha_RD901F-40-00D_Single_Vertical, SW_100_SPDT, SW_Taiway_200_DPDT, SW_Taiway_200_SPDT, Thonkiconn_PJ301M

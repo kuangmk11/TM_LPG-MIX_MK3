@@ -1,5 +1,6 @@
 (sym_lib_table
 	(version 7)
-	(lib (name "CGE_symbols") (type "Legacy") (uri "${KIPRJMOD}/CGE_symbols.lib") (options "") (descr "Missing Mile Modular house symbols"))
+	(lib (name "CGE_symbols") (type "Legacy") (uri "${KIPRJMOD}/CGE_symbols.lib") (options "") (descr "Chris Earnshaw custom symbols, legacy format"))
 	(lib (name "TM_LPG-MIX_MK3-cache") (type "Legacy") (uri "${KIPRJMOD}/TM_LPG-MIX_MK3-cache.lib") (options "") (descr "Legacy project cache library"))
+	(lib (name "MMM") (type "KiCad") (uri "${KIPRJMOD}/MMM.kicad_sym") (options "") (descr "Missing Mile Modular house symbols"))
 )
