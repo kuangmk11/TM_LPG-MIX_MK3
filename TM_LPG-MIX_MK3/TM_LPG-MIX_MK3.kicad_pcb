@@ -2006,7 +2006,7 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "3ecea77e-d96f-4764-89ab-40be3d55dff9")
-		(at 26.9 84.666797)
+		(at 26.505 86.4318)
 		(descr "Through hole straight pin header, 1x08, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x08 2.54mm single row")
 		(property "Reference" "REF**"
