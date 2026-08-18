@@ -4,7 +4,7 @@ Generated from `TM_LPG-MIX_MK3/TM_LPG-MIX_MK3.kicad_sch`, which is the design of
 
 **This list is ahead of the board files.** The MK3 decay controls are in the schematic and on the
 panel, but the control board has not been relaid to carry them yet - see the README. Eight
-placements below (RV5, SW7, C15-C18, R24, R25) exist in the schematic only. Everything else is on
+placements below (RV5, SW2, C6-C9, R19, R20) exist in the schematic only. Everything else is on
 the boards exactly as drawn. 87 placements, 34 distinct lines.
 
 Two parts to this list:
@@ -15,7 +15,7 @@ Two parts to this list:
 Quantities are exactly what one module needs, with no spares.
 
 **This module has no Eurorack power header.** It is powered through the two 2x8 expander headers,
-J18 (GATES) and J21 (PULSES), whose pins 11-16 carry -12V, GND and +12V from the Turing Machine.
+J12 (GATES) and J13 (PULSES), whose pins 11-16 carry -12V, GND and +12V from the Turing Machine.
 
 ## Resistors
 
@@ -23,19 +23,18 @@ The board draws `R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm`, so these are ordinary 1
 
 | Value | Qty | Refs | Part Number |
 | --- | --- | --- | --- |
-| 2k | 8 | R1, R2, R7, R8, R9, R10, R15, R16 | MFR-25FBF52-2K |
-| 10k | 4 | R6, R14, **R20, R21** | MFR-25FBF52-10K |
-| 47k | 3 | R5, R13, R22 | MFR-25FBF52-47K |
-| 5k1 | 2 | **R24, R25** | MFR-25FBF52-5K1 |
-| 100k | 4 | R3, R11, R17, R23 | MFR-25FBF52-100K |
-| 470R | 2 | R4, R12 | MFR-25FBF52-470R |
+| 2k | 8 | R3-R10 | MFR-25FBF52-2K |
+| 10k | 4 | R13, R14, **R11, R12** | MFR-25FBF52-10K |
+| 47k | 3 | R2, R15, R16 | MFR-25FBF52-47K |
+| 5k1 | 2 | **R19, R20** | MFR-25FBF52-5K1 |
+| 100k | 4 | R1, R21, R22, R23 | MFR-25FBF52-100K |
+| 470R | 2 | R17, R18 | MFR-25FBF52-470R |
 
-R20 and R21 were 47k. They are the Mix-mode shunt, and MK3 puts a 5k1 + 50k rheostat in series
+R11 and R12 were 47k. They are the Mix-mode shunt, and MK3 puts a 5k1 + 50k rheostat in series
 with them, so they drop to 10k to keep the sweep centred on the value the design was tested at -
-see "Decay" below. R24 and R25 are the pot's end stops.
+see "Decay" below. R19 and R20 are the pot's end stops.
 
-R18 and R19 are not placed - the reference numbering has gaps, which is normal. They belonged to
-the KiCad 5 daughter board, whose circuit was absorbed into the IC and control boards.
+The numbering is contiguous since the re-annotation, so the old R18/R19 gap is gone.
 
 ## Capacitors
 
@@ -43,16 +42,16 @@ Both values use the same `C_Disc_D4.3mm_W1.9mm_P5.00mm` footprint, so both want 
 
 | Value | Qty | Refs | Part Number | |
 | --- | --- | --- | --- | --- |
-| 100n | 11 | C1 (control), C2-C4, C7, C8, C12-C14 (IC board), **C16, C18** | K104K15X7RF53H5 | Bypass, coupling, and the slow LPG step |
-| 22n | 2 | **C15, C17** | C322C223K5R5TA | The middle LPG step |
-| 10n | 2 | C5, C6 | C322C103K5R5TA | Vactrol timing, the base value |
+| 100n | 11 | C1-C3, C10-C15, **C7, C9** | K104K15X7RF53H5 | Bypass, coupling, and the slow LPG step |
+| 22n | 2 | **C6, C8** | C322C223K5R5TA | The middle LPG step |
+| 10n | 2 | C4, C5 | C322C103K5R5TA | Vactrol timing, the base value |
 
-C5 and C6 are the vactrol timing components and set the LPG decay. The README explains the choice:
+C4 and C5 are the vactrol timing components and set the LPG decay. The README explains the choice:
 220n there gives a decay so fast the low-pass gate is essentially inaudible, and 10n - the value the
 boards are drawn with - gives roughly 0.5 to 1 second.
 
-On MK3 they stay at 10n and become the **base** value. SW7 parallels C15/C17 (22n) or C16/C18
-(100n) onto them, giving **10n / 33n / 110n** with SW7 centre-off equal to the board as it was.
+On MK3 they stay at 10n and become the **base** value. SW2 parallels C6/C8 (22n) or C7/C9
+(100n) onto them, giving **10n / 33n / 110n** with SW2 centre-off equal to the board as it was.
 Parallel capacitors can only add, which is why the base has to be the smallest value and the
 author's 4n7 step is out of reach from a 10n base - the DECAY pot covers that direction instead.
 
@@ -60,12 +59,12 @@ author's 4n7 step is out of reach from a 10n base - the DECAY pot covers that di
 
 | Description | Qty | Refs | Part Number | |
 | --- | --- | --- | --- | --- |
-| LED 3mm red diffused | 8 | D1-D8 | WP710A10ID | Panel indicators |
-| Diode 1N914 | 1 | D10 | 1N914 | DO-35 |
-| Transistor 2N3904 | 1 | Q2 | 2N3904BU | TO-92 |
-| Op Amp TL074 | 1 | U1 | TL074CN | 14-DIP |
-| Op Amp TL072 | 1 | U2 | TL072CP | 8-DIP |
-| Analog switch CD4053B | 5 | U3, U4, U8, U9, U10 | CD4053BE | 16-DIP, all on the IC board |
+| LED 3mm red diffused | 8 | D1-D4, D6-D9 | WP710A10ID | Panel indicators |
+| Diode 1N914 | 1 | D5 | 1N914 | DO-35 |
+| Transistor 2N3904 | 1 | Q1 | 2N3904BU | TO-92 |
+| Op Amp TL074 | 1 | U2 | TL074CN | 14-DIP |
+| Op Amp TL072 | 1 | U5 | TL072CP | 8-DIP |
+| Analog switch CD4053B | 5 | U1, U3, U4, U6, U7 | CD4053BE | 16-DIP, all on the left board |
 
 ## Sockets, switches and connectors
 
@@ -73,13 +72,13 @@ Every IC footprint in this design is a `_Socket` variant, so the sockets below a
 
 | Description | Qty | Refs | Part Number | |
 | --- | --- | --- | --- | --- |
-| IC socket 16-DIP | 5 | U3, U4, U8, U9, U10 | 4816-3000-CP | |
-| IC socket 14-DIP | 1 | U1 | 4814-3000-CP | |
-| IC socket 8-DIP | 1 | U2 | 4808-3000-CP | |
-| Toggle SPDT ON-OFF-ON | 4 | SW1, SW2, SW3, SW6 | 200MSP3T2B1M2QE | Sub-miniature, 10-48 bushing, PC pins - the E-Switch equivalent of the Taiway 200-series the footprint names |
-| Header 2x8 male 2.54mm | 2 | J18, J21 | PRPC008DAAN-RC | GATES and PULSES to the Turing Machine - these also bring in the power |
-| Header 1x10 male | 1 strip | J22, J23 | PRPC040SAAN-RC | 1x40 breakaway, 20 pins needed. On the IC board. |
-| Socket 1x10 female | 2 | J24, J25 | PPTC101LFBN-RC | On the control board. J22/J24 and J23/J25 are the board-to-board pairs. |
+| IC socket 16-DIP | 5 | U1, U3, U4, U6, U7 | 4816-3000-CP | |
+| IC socket 14-DIP | 1 | U2 | 4814-3000-CP | |
+| IC socket 8-DIP | 1 | U5 | 4808-3000-CP | |
+| Toggle SPDT ON-OFF-ON | 4 | SW1, SW4, SW5, SW6 | 200MSP3T2B1M2QE | Sub-miniature, 10-48 bushing, PC pins - the E-Switch equivalent of the Taiway 200-series the footprint names |
+| Header 2x8 male 2.54mm | 2 | J12, J13 | PRPC008DAAN-RC | GATES and PULSES to the Turing Machine - these also bring in the power |
+| Header 1x10 male | 1 strip | J7, J9 | PRPC040SAAN-RC | 1x40 breakaway, 20 pins needed. On the left board's front. |
+| Socket 1x10 female | 2 | J6, J8 | PPTC101LFBN-RC | On the middle board's back. J6/J7 and J8/J9 are the board-to-board pairs. |
 
 ## Source elsewhere
 
@@ -89,12 +88,12 @@ DigiKey stocks none of these. They are left out of the CSV so the upload matches
 | --- | --- | --- | --- | --- |
 | Vactrol VTL5C3 or equivalent | 8 | V1-V8 | Small Bear, Tayda, Thonk, synthCube | See the note below |
 | Potentiometer Alpha RD901F-40-00D, 100k | 4 | RV1-RV4 | Thonk, Modular Addict, Tayda | 9mm vertical. Taper is not specified by the design - see the note below. |
-| 3.5mm jack QingPu PJ398SM | 7 | J10, J11, J12, J14-J17 | Thonk, Modular Addict | Thonkiconn |
-| Toggle DPDT ON-OFF-ON | **2** | SW5, **SW7** | Tayda, Love My Switches, Small Bear | Taiway 200-MDP3-T2B1M2QE. Identical parts - SW7 is the LPG RANGE switch. See the note below. |
+| 3.5mm jack QingPu PJ398SM | 7 | J1-J5, J10, J11 | Thonk, Modular Addict | Thonkiconn. Footprint MMM:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles |
+| Toggle DPDT ON-OFF-ON | **2** | SW3, **SW2** | Tayda, Love My Switches, Small Bear | Taiway 200-MDP3-T2B1M2QE. Identical parts - SW2 is the LPG RANGE switch, SW3 the LPG/Mix mode switch. See the note below. |
 | Potentiometer Alpha RD902F-40-00D, **50k dual-gang linear** | 1 | **RV5** | Thonk, Modular Addict, Tayda | 9mm vertical, two gangs. B50K. This is the DECAY control - see the note below. |
 
 Also needed: **5** knobs, the front panel, M3 mounting hardware, and two 16-way IDC ribbon cables to
-connect J18 and J21 to the Turing Machine's expander headers. There is no Eurorack power cable on
+connect J12 and J13 to the Turing Machine's expander headers. There is no Eurorack power cable on
 this module - see the note at the top.
 
 **The DECAY knob must be 16 mm or smaller.** It sits 11.1 mm from the right edge of a 10 HP panel,
@@ -138,22 +137,22 @@ so DECAY is live whichever mode is selected:
 
 | | shunt to ground | sweep |
 | --- | --- | --- |
-| Mix | R20/R21 10k + R24/R25 5k1 + RV5 | **15k1 - 65k1**, straddling the tested 47k |
-| LPG | selected capacitor + R24/R25 5k1 + RV5 | 5k1 - 55k1 in series with 10n / 33n / 110n |
+| Mix | R11/R12 10k + R19/R20 5k1 + RV5 | **15k1 - 65k1**, straddling the tested 47k |
+| LPG | selected capacitor + R19/R20 5k1 + RV5 | 5k1 - 55k1 in series with 10n / 33n / 110n |
 
 Turning DECAY clockwise means more shunt, so a longer-reading decay in both modes.
 
-**Why R20/R21 are 10k.** The shunt divides against the vactrol LDR, so the -6 dB point falls where
+**Why R11/R12 are 10k.** The shunt divides against the vactrol LDR, so the -6 dB point falls where
 the LDR resistance equals the shunt: the shunt range *is* the decay range. But a small shunt also
 drops the level while the gate is open, and those pull opposite ways:
 
-| R20/R21 | Mix sweep | Decay range | Level span, VTL5C3 | Level span, home-made vactrols | 47k lands at |
+| R11/R12 | Mix sweep | Decay range | Level span, VTL5C3 | Level span, home-made vactrols | 47k lands at |
 | --- | --- | --- | --- | --- | --- |
 | 22k | 27k1 - 77k1 | 2.85x | 0.20 dB | 0.93 dB | 40% rotation |
 | **10k** | **15k1 - 65k1** | **4.31x** | **0.43 dB** | **1.84 dB** | **64% rotation** |
 | 0R link | 5k1 - 55k1 | 10.8x | 1.40 dB | 5.18 dB | 84% rotation |
 
-**Wide-sweep build option.** Fit 0R links for R20/R21 and an **A-taper** RD902F instead, and you get
+**Wide-sweep build option.** Fit 0R links for R11/R12 and an **A-taper** RD902F instead, and you get
 the README's literal 5k1 - 55k1, 10.8x of range. The costs: about 5 dB of ducking at the fully
 anticlockwise end if you build with home-made GL5528 vactrols, whose on-resistance is several kOhm
 rather than the VTL5C3's ~1k, and the tested 47k stranded at 84% of rotation. The A taper is what
